@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en-IN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <title>Digvijay Chouhan</title>
@@ -9,6 +9,7 @@
 <meta property="og:title" content="Digvijay Chouhan: security, audit and AI governance">
 <meta property="og:description" content="I help companies pass security, privacy and AI audits, and keep the controls working after the auditor leaves. Nearly 20 years in IT, 13 external audit cycles.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%234a2fa8' stroke-width='3'/%3E%3Cpath d='M10 17l4 4 8-10' fill='none' stroke='%234a2fa8' stroke-width='3'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("dc-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Digvijay Chouhan","jobTitle":"Information Security and Compliance Manager","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/digvijaychouhan","https://github.com/digvjy-ssc"],"knowsAbout":["ISO/IEC 27001","SOC 2","HIPAA","ISO 22301","ISO/IEC 42001","Digital Personal Data Protection Act","Governance, risk and compliance","Internal audit","AI governance"]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <style>
@@ -28,7 +29,7 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .intro{color:var(--soft);margin-top:-12px;margin-bottom:26px}
 
 /* opening */
-.hero{display:grid;gap:36px;align-items:center;padding-top:clamp(32px,4vw,56px)}
+.hero{display:grid;gap:36px;align-items:center;padding-top:clamp(68px,6vw,80px)}
 @media(min-width:860px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .role{font-weight:650;color:var(--stamp);margin:14px 0 0;font-size:18px}
 .lead{font-size:clamp(19px,2vw,22px);line-height:1.45;margin-top:18px}
@@ -74,12 +75,18 @@ figcaption{color:var(--soft);font-size:16px;margin-top:10px}
 .last h2{margin-bottom:14px}.last ul{list-style:none;margin:0 0 18px;padding:0}.last li{padding:10px 0;border-bottom:1px solid var(--line)}.last li span{display:block;color:var(--soft);font-size:16px}
 .open{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
 .open li{border:2px solid var(--stamp);border-radius:999px;padding:4px 14px;font-weight:600;font-size:16px;color:var(--stamp)}
+.theme{position:absolute;top:14px;right:max(14px,calc((100vw - 1140px)/2));display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border:2px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:600 15px Archivo,Arial,sans-serif;cursor:pointer}
+.theme:hover{border-color:var(--stamp)}.theme:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+:root[data-theme=light] .theme .sun,:root[data-theme=dark] .theme .moon{display:none}
+body{position:relative}
 footer{color:var(--soft);font-size:15px;padding-top:0!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
+<button class="theme" id="themeBtn" type="button" aria-label="Switch to dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg><span>Dark</span></button>
 <header class="band hero">
  <div>
   <h1>Digvijay Chouhan</h1>
@@ -144,6 +151,12 @@ footer{color:var(--soft);font-size:15px;padding-top:0!important}
 const s=[[92,92,66,-14],[226,74,58,9],[352,92,70,-6],[482,82,60,13],[60,218,54,8],[172,206,68,-9],[300,218,60,12],[420,214,66,-11],[515,206,42,6],[104,340,64,11],[236,340,62,-7],[362,344,66,8],[486,332,60,-13]];
 const lab=['ISO 27001','ISO 27001','ISO 27001','ISO 27001','SOC 2','SOC 2','SOC 2','ISO 22301','22301','ISO 22301','HIPAA','HIPAA','HIPAA'];
 document.getElementById('stamps').innerHTML=s.map(([x,y,r,a],i)=>`<g transform="translate(${x} ${y}) rotate(${a})" fill="none" stroke="var(--stamp)" opacity="${[1,.82,.92,.74,.88][i%5]}"><circle r="${r}" stroke-width="4"/><circle r="${r-8}" stroke-width="1.5"/><path d="M${-r*.24} ${-r*.2}l${r*.17} ${r*.18} ${r*.32} ${-r*.38}" stroke-width="${r*.09}" stroke-linecap="round" stroke-linejoin="round"/><text y="${r*.38}" text-anchor="middle" stroke="none" fill="var(--stamp)" font-family="Archivo,Arial,sans-serif" font-weight="750" font-size="${Math.max(12,r*.23)}">${lab[i]}</text></g>`).join('');
+}
+{
+const root=document.documentElement,b=document.getElementById('themeBtn');
+const paint=()=>{const d=root.dataset.theme==='dark';b.querySelector('span').textContent=d?'Light':'Dark';b.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme')};
+paint();
+b.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('dc-theme',root.dataset.theme)}catch(e){}paint()});
 }
 </script>
 </body>
